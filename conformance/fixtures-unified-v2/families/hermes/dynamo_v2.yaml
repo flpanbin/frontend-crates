@@ -1,39 +1,35 @@
-capture_selection: {"family":"hermes","implementation":"dynamo_v2","lineage":[{"family":"hermes","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.11.yaml","version":"0.10.11"},{"family":"hermes","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.12.yaml","version":"0.10.12"},{"family":"hermes","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.16.yaml","version":"0.10.16"},{"family":"hermes","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.7.yaml","version":"0.10.7"},{"family":"hermes","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.9.yaml","version":"0.10.9"}],"mode":"unified","payload_sha256":"7bf64014b71eb915155c4b4eefe46430ed337ee3a106af0d84b74e1364973ee3","source":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.16.yaml","surface":"unified","version":"0.10.16"}
+capture_selection: {"family":"hermes","implementation":"dynamo_v2","lineage":[{"family":"hermes","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.11.yaml","version":"0.10.11"},{"family":"hermes","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.12.yaml","version":"0.10.12"},{"family":"hermes","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.18.yaml","version":"0.10.18"},{"family":"hermes","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.7.yaml","version":"0.10.7"},{"family":"hermes","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.9.yaml","version":"0.10.9"}],"mode":"unified","payload_sha256":"b1ceb44a0903faf482de763f5400b91831c08b497fc99d0e7870042debfba7b3","source":"conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.18.yaml","surface":"unified","version":"0.10.18"}
 document:
   mode: unified
 schema_version: 3
 provenance:
   status: captured
-  origin: origin_ea3a930369b193f2
+  origin: origin_fb611c2851c4566b
 origins:
-  origin_ea3a930369b193f2:
-    crate_version: 0.10.16
-    source_sha256: f325fe8dbfe4aedb86d7c68083bb688a2caa5e87ea6673035aaf3b41df5f59e0
-    git_commit: 04543c8eecbfffd47d153d77db89a4efb6351ca0
+  origin_fb611c2851c4566b:
+    crate_version: 0.10.18
+    source_sha256: 222892b7899ee24c9e00711a61ac3f086c0df9f52700ca35efb5ff81209f4d1f
+    git_commit: 9dc291d0c9104f81ceb53510aa793ef96a496596
   origin_883f78c28b7d2088:
     crate_version: 0.10.7
     source_sha256: f619b8a811eb503baaf21c349ce337090f35340f22cc0e05a776dff1402e533f
     git_commit: 731c488a763345d2940794be01d3a5d7c89ebc3a
-  origin_fa745f4346e407ec:
-    crate_version: 0.10.16
-    source_sha256: 82bbe3366fd56f6e10d4fddfa579039a31a884cbdc8e7fc87fb2e43196b66006
-    git_commit: 790e901b4957c11bc47dffd4e0a41c171440df96
 producers:
   producer_446828e67b23fad3:
     captured_with:
       dynamo_v2: 0.10.7
     capture_origin: origin_883f78c28b7d2088
-  producer_22c41dbc6d761a15:
+  producer_b039f99d1bb1cc9d:
     captured_with:
-      dynamo_v2: 0.10.16
-    capture_origin: origin_fa745f4346e407ec
+      dynamo_v2: 0.10.18
+    capture_origin: origin_fb611c2851c4566b
 contexts:
   context_cdf0b3c0134ec96f:
     mode: unified
     record_metadata:
       parser_path: unified
 record_defaults:
-  member: conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.16.yaml
+  member: conformance/fixtures-unified-v2/families/hermes/dynamo_v2-0.10.18.yaml
   producer: producer_446828e67b23fad3
   context: context_cdf0b3c0134ec96f
 records:
@@ -5017,7 +5013,7 @@ records:
       - expected: []
   schema_enum_integer_union_string_nonmember:
     case_key: UNIFIED.7-tool-argument-declared-types-enum_integer_union_string_nonmember
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 199402fc88dc961d6e1b75d7d5edb798416367a8a231cb9e8cda31f05a1617c3
     output:
       assembled:
@@ -5060,7 +5056,7 @@ records:
       - expected: []
   schema_enum_string_literal_boolean_union:
     case_key: UNIFIED.7-tool-argument-declared-types-enum_string_literal_boolean_union
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: e40d000a7ae226910439fafc67aea2f0247efd44f6579944ee3868d70315aa23
     output:
       assembled:
@@ -5103,7 +5099,7 @@ records:
       - expected: []
   schema_float_const_integer_precision:
     case_key: UNIFIED.7-tool-argument-unions-and-intersections-float_const_integer_precision
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 596baa5a5081e1aa5af8fea27d923fe3d44484de7adce3c1f31742ef28703a55
     output:
       assembled:
@@ -5272,7 +5268,7 @@ records:
       - expected: []
   schema_overlapping_oneOf_union:
     case_key: UNIFIED.7-tool-argument-unions-and-intersections-overlapping_oneOf_union
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 4bb3e8b260afc8c0c40199e2ef783b3e4347e15be94f37ba7fb60b185fc2c3f9
     output:
       assembled:
@@ -5315,7 +5311,7 @@ records:
       - expected: []
   schema_ref_nested_id_scope:
     case_key: UNIFIED.7-tool-argument-schema-references-ref_nested_id_scope
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: d77f53ed1d790e420a61ccb8997008871389c33a973846f3794b4224abe92d90
     output:
       assembled:
@@ -5505,7 +5501,7 @@ records:
       - expected: []
   schema_type_array_string_integer_leading_zero:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_integer_leading_zero
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: c594dfb0a644951712a3a2576063690b1501efc8f65f76de168a4644e13a556f
     output:
       assembled:
@@ -5527,7 +5523,7 @@ records:
       - expected: []
   schema_type_array_string_integer_minimum:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_integer_minimum
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 61c2a53f0870274959ed699487c7505a3961ffa90941afd1ca0fac0329a9dd5c
     output:
       assembled:
@@ -5549,7 +5545,7 @@ records:
       - expected: []
   schema_type_array_string_integer_not_const:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_integer_not_const
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 7a0ced6a4b28a03f91d9473bc031be9b750a5fbce6bdb2649f8aa88b874de1d7
     output:
       assembled:
@@ -5571,7 +5567,7 @@ records:
       - expected: []
   schema_type_array_string_number_decimal:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_number_decimal
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: fa8b77be029d1fa33c9184b0c43f9ba93eda8e0a0a4a40bcae0d6a6daf904b17
     output:
       assembled:
@@ -5593,7 +5589,7 @@ records:
       - expected: []
   schema_typed_enum_union:
     case_key: UNIFIED.7-tool-argument-unions-and-intersections-typed_enum_union
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: e420944eb3a016e5a607661207bd45fba934797e1235ead123ae0a05ae1d9a51
     output:
       assembled:

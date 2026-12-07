@@ -1,39 +1,35 @@
-capture_selection: {"family":"mistral_4","implementation":"dynamo_v2","lineage":[{"family":"mistral_4","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.11.yaml","version":"0.10.11"},{"family":"mistral_4","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.12.yaml","version":"0.10.12"},{"family":"mistral_4","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.16.yaml","version":"0.10.16"},{"family":"mistral_4","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.7.yaml","version":"0.10.7"},{"family":"mistral_4","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.9.yaml","version":"0.10.9"}],"mode":"unified","payload_sha256":"6eb943ad47f80f2df2d1f06a68d02d6216c0e5976a0577f8ac1bf2f687c39bc1","source":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.16.yaml","surface":"unified","version":"0.10.16"}
+capture_selection: {"family":"mistral_4","implementation":"dynamo_v2","lineage":[{"family":"mistral_4","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.11.yaml","version":"0.10.11"},{"family":"mistral_4","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.12.yaml","version":"0.10.12"},{"family":"mistral_4","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.18.yaml","version":"0.10.18"},{"family":"mistral_4","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.7.yaml","version":"0.10.7"},{"family":"mistral_4","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.9.yaml","version":"0.10.9"}],"mode":"unified","payload_sha256":"d099d9160ecbab55a94bab2c80364e89c42edd3de898173f3a4d0a8aaa1a084a","source":"conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.18.yaml","surface":"unified","version":"0.10.18"}
 document:
   mode: unified
 schema_version: 3
 provenance:
   status: captured
-  origin: origin_ea3a930369b193f2
+  origin: origin_fb611c2851c4566b
 origins:
-  origin_ea3a930369b193f2:
-    crate_version: 0.10.16
-    source_sha256: f325fe8dbfe4aedb86d7c68083bb688a2caa5e87ea6673035aaf3b41df5f59e0
-    git_commit: 04543c8eecbfffd47d153d77db89a4efb6351ca0
+  origin_fb611c2851c4566b:
+    crate_version: 0.10.18
+    source_sha256: 222892b7899ee24c9e00711a61ac3f086c0df9f52700ca35efb5ff81209f4d1f
+    git_commit: 9dc291d0c9104f81ceb53510aa793ef96a496596
   origin_883f78c28b7d2088:
     crate_version: 0.10.7
     source_sha256: f619b8a811eb503baaf21c349ce337090f35340f22cc0e05a776dff1402e533f
     git_commit: 731c488a763345d2940794be01d3a5d7c89ebc3a
-  origin_fa745f4346e407ec:
-    crate_version: 0.10.16
-    source_sha256: 82bbe3366fd56f6e10d4fddfa579039a31a884cbdc8e7fc87fb2e43196b66006
-    git_commit: 790e901b4957c11bc47dffd4e0a41c171440df96
 producers:
   producer_446828e67b23fad3:
     captured_with:
       dynamo_v2: 0.10.7
     capture_origin: origin_883f78c28b7d2088
-  producer_22c41dbc6d761a15:
+  producer_b039f99d1bb1cc9d:
     captured_with:
-      dynamo_v2: 0.10.16
-    capture_origin: origin_fa745f4346e407ec
+      dynamo_v2: 0.10.18
+    capture_origin: origin_fb611c2851c4566b
 contexts:
   context_cdf0b3c0134ec96f:
     mode: unified
     record_metadata:
       parser_path: unified
 record_defaults:
-  member: conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.16.yaml
+  member: conformance/fixtures-unified-v2/families/mistral_4/dynamo_v2-0.10.18.yaml
   producer: producer_446828e67b23fad3
   context: context_cdf0b3c0134ec96f
 records:
@@ -3029,7 +3025,7 @@ records:
       - expected: []
   schema_enum_integer_union_string_nonmember:
     case_key: UNIFIED.7-tool-argument-declared-types-enum_integer_union_string_nonmember
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 3ec72827fadc3d214e916d61c0cf527db5fc9f0593112040727659d98c5a24e1
     output:
       assembled:
@@ -3060,7 +3056,7 @@ records:
       - expected: []
   schema_enum_string_literal_boolean_union:
     case_key: UNIFIED.7-tool-argument-declared-types-enum_string_literal_boolean_union
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: ce28e1ee62e9c90953dcc7fcd1c81cbfdadb1f65f813947784d9aab98af8e9de
     output:
       assembled:
@@ -3091,7 +3087,7 @@ records:
       - expected: []
   schema_float_const_integer_precision:
     case_key: UNIFIED.7-tool-argument-unions-and-intersections-float_const_integer_precision
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 2e7fd99ce35b25453723e3d198226f5f8143082c896c248afb42b8b0df21ac31
     output:
       assembled:
@@ -3212,7 +3208,7 @@ records:
       - expected: []
   schema_overlapping_oneOf_union:
     case_key: UNIFIED.7-tool-argument-unions-and-intersections-overlapping_oneOf_union
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 506809eb387135d09769024391523f9ec2b53ade32fdca348ebe86de3f2d7495
     output:
       assembled:
@@ -3243,7 +3239,7 @@ records:
       - expected: []
   schema_ref_nested_id_scope:
     case_key: UNIFIED.7-tool-argument-schema-references-ref_nested_id_scope
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: fdeb014ad543428c21d493517b279d1cba8a4f31229fd753b468cb85eba23cbc
     output:
       assembled:
@@ -3379,7 +3375,7 @@ records:
       - expected: []
   schema_type_array_string_integer_leading_zero:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_integer_leading_zero
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 7e0a4e23a44c6c15fc9f22d4f885d7fd7b0d6b08f180d6e0d2a2dc7f455fe408
     output:
       assembled:
@@ -3395,7 +3391,7 @@ records:
       - expected: []
   schema_type_array_string_integer_minimum:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_integer_minimum
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 8836fea0ee3e612922a81b2e397cbdf1f64734c1283a2edd13a40c6863c1139c
     output:
       assembled:
@@ -3411,7 +3407,7 @@ records:
       - expected: []
   schema_type_array_string_integer_not_const:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_integer_not_const
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: dfdc252b39744cdb569b5e870a4e6143db9d0b9735dfd315f585f84f5d1e70b1
     output:
       assembled:
@@ -3427,7 +3423,7 @@ records:
       - expected: []
   schema_type_array_string_number_decimal:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_number_decimal
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 501c7c068e75d61f3b0c5bced1903576cc8dccf37ee0804b8a0779600889b79a
     output:
       assembled:
@@ -3443,7 +3439,7 @@ records:
       - expected: []
   schema_typed_enum_union:
     case_key: UNIFIED.7-tool-argument-unions-and-intersections-typed_enum_union
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: e3b2f46f50aeda17f73eceedef0daee414fbdc40c9b7d51db56ecb07a2829fe3
     output:
       assembled:

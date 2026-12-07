@@ -1,15 +1,15 @@
-capture_selection: {"family":"qwen3_coder","implementation":"dynamo_v2","lineage":[{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.11.yaml","version":"0.10.11"},{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.12.yaml","version":"0.10.12"},{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.16.yaml","version":"0.10.16"},{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.6.yaml","version":"0.10.6"},{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.7.yaml","version":"0.10.7"},{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.9.yaml","version":"0.10.9"}],"mode":"unified","payload_sha256":"fc3678020d20e76fe3ae6c75a4f7f958fccbc0d97ece9a1f2db19eca27e99fc8","source":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.16.yaml","surface":"unified","version":"0.10.16"}
+capture_selection: {"family":"qwen3_coder","implementation":"dynamo_v2","lineage":[{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.11.yaml","version":"0.10.11"},{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.12.yaml","version":"0.10.12"},{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.18.yaml","version":"0.10.18"},{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.6.yaml","version":"0.10.6"},{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.7.yaml","version":"0.10.7"},{"family":"qwen3_coder","implementation":"dynamo_v2","kind":"history","path":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.9.yaml","version":"0.10.9"}],"mode":"unified","payload_sha256":"4b91147af8362f2ab5d081e887ec38962592e930a0d5ccfbc4fab813cca054e4","source":"conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.18.yaml","surface":"unified","version":"0.10.18"}
 document:
   mode: unified
 schema_version: 3
 provenance:
   status: captured
-  origin: origin_ea3a930369b193f2
+  origin: origin_fb611c2851c4566b
 origins:
-  origin_ea3a930369b193f2:
-    crate_version: 0.10.16
-    source_sha256: f325fe8dbfe4aedb86d7c68083bb688a2caa5e87ea6673035aaf3b41df5f59e0
-    git_commit: 04543c8eecbfffd47d153d77db89a4efb6351ca0
+  origin_fb611c2851c4566b:
+    crate_version: 0.10.18
+    source_sha256: 222892b7899ee24c9e00711a61ac3f086c0df9f52700ca35efb5ff81209f4d1f
+    git_commit: 9dc291d0c9104f81ceb53510aa793ef96a496596
   origin_6bfdab078ceeecc5:
     crate_version: 0.10.6
     source_sha256: ceea4408160a3c17849525b03508ada3a6f7f54bb1a3d375675b6e4001fafc14
@@ -18,10 +18,6 @@ origins:
     crate_version: 0.10.7
     source_sha256: 8cbe85cda4fbb66d5cde7bb4d09367633a19ba18b57a0a7bd3198c42d565df81
     git_commit: 7f1faf65f72849bc2d78a9b1b1ff1a6ce0345daf
-  origin_fa745f4346e407ec:
-    crate_version: 0.10.16
-    source_sha256: 82bbe3366fd56f6e10d4fddfa579039a31a884cbdc8e7fc87fb2e43196b66006
-    git_commit: 790e901b4957c11bc47dffd4e0a41c171440df96
 producers:
   producer_7fc319cb3947da5f:
     captured_with:
@@ -31,16 +27,16 @@ producers:
     captured_with:
       dynamo_v2: 0.10.7
     capture_origin: origin_6ab68040434adff2
-  producer_22c41dbc6d761a15:
+  producer_b039f99d1bb1cc9d:
     captured_with:
-      dynamo_v2: 0.10.16
-    capture_origin: origin_fa745f4346e407ec
+      dynamo_v2: 0.10.18
+    capture_origin: origin_fb611c2851c4566b
 contexts:
   context_cdf0b3c0134ec96f:
     mode: unified
     record_metadata:
       parser_path: unified
-  context_8789b8a0e08ea5f8:
+  context_a9d2890ca0130c59:
     mode: unified
     record_metadata:
       parser_path: unified
@@ -120,11 +116,11 @@ contexts:
 
                 </tool_call>'
         provenance:
-          crate_version: 0.10.16
-          source_sha256: f325fe8dbfe4aedb86d7c68083bb688a2caa5e87ea6673035aaf3b41df5f59e0
-          git_commit: 04543c8eecbfffd47d153d77db89a4efb6351ca0
+          crate_version: 0.10.18
+          source_sha256: 222892b7899ee24c9e00711a61ac3f086c0df9f52700ca35efb5ff81209f4d1f
+          git_commit: 9dc291d0c9104f81ceb53510aa793ef96a496596
           implementation: dynamo_v2
-          version: 0.10.16
+          version: 0.10.18
           adapter_sha256: 336fc5f926297f4a860026da32ae67dbc43aae4cf8bf5ff35fb5155a0912ff28
           job_sha256: 8f795c3210a437e4abe9f35fa4df019bf9e62d0533d02d4c4bf446b448df1889
         resolution: fresh_execution
@@ -461,174 +457,8 @@ contexts:
           adapter_sha256: 7590736f62684c273f10c4f47e065178134b4d2fafdfb6584b670f0819f22c82
           job_sha256: 8f795c3210a437e4abe9f35fa4df019bf9e62d0533d02d4c4bf446b448df1889
         resolution: fresh_execution
-      - result:
-          assembled:
-          - kind: tool_call
-            name: capture_payload
-            arguments: '{"metrics":["temperature","humidity"],"count":5}'
-          chunks:
-          - expected:
-            - kind: tool_call
-              name: capture_payload
-              arguments: '{"metrics":["temperature","humidity"],"count":5}'
-              complete: true
-          - expected: []
-          capture_input:
-            init:
-              starting_state: None
-              tool_output_mode: Native
-              named_tool: null
-            finish_reason: stop
-            input: '<tool_call>
-
-              <function=capture_payload>
-
-              <parameter=metrics>
-
-              ["temperature","humidity"]
-
-              </parameter>
-
-              <parameter=count>
-
-              5
-
-              </parameter>
-
-              </function>
-
-              </tool_call>'
-            tools:
-            - name: capture_payload
-              parameters:
-                type: object
-                properties:
-                  metrics:
-                    type: array
-                    items:
-                      type: string
-                    enum:
-                    - temperature
-                    - humidity
-                    - co2
-                  count:
-                    type: integer
-                    enum:
-                    - auto
-            chunks:
-            - delta_text: '<tool_call>
-
-                <function=capture_payload>
-
-                <parameter=metrics>
-
-                ["temperature","humidity"]
-
-                </parameter>
-
-                <parameter=count>
-
-                5
-
-                </parameter>
-
-                </function>
-
-                </tool_call>'
-        provenance:
-          crate_version: 0.10.16
-          source_sha256: 82bbe3366fd56f6e10d4fddfa579039a31a884cbdc8e7fc87fb2e43196b66006
-          git_commit: 790e901b4957c11bc47dffd4e0a41c171440df96
-          implementation: dynamo_v2
-          version: 0.10.16
-          adapter_sha256: 2de64c1bfaa0a8aa86a1fc2a01c6b752a489f9383ae4e2c26b12ea9721bf9920
-          job_sha256: 8f795c3210a437e4abe9f35fa4df019bf9e62d0533d02d4c4bf446b448df1889
-        resolution: fresh_execution
-      - result:
-          assembled:
-          - kind: tool_call
-            name: capture_payload
-            arguments: '{"metrics":["temperature","humidity"],"count":5}'
-          chunks:
-          - expected:
-            - kind: tool_call
-              name: capture_payload
-              arguments: '{"metrics":["temperature","humidity"],"count":5}'
-              complete: true
-          - expected: []
-          capture_input:
-            init:
-              starting_state: None
-              tool_output_mode: Native
-              named_tool: null
-            finish_reason: stop
-            input: '<tool_call>
-
-              <function=capture_payload>
-
-              <parameter=metrics>
-
-              ["temperature","humidity"]
-
-              </parameter>
-
-              <parameter=count>
-
-              5
-
-              </parameter>
-
-              </function>
-
-              </tool_call>'
-            tools:
-            - name: capture_payload
-              parameters:
-                type: object
-                properties:
-                  metrics:
-                    type: array
-                    items:
-                      type: string
-                    enum:
-                    - temperature
-                    - humidity
-                    - co2
-                  count:
-                    type: integer
-                    enum:
-                    - auto
-            chunks:
-            - delta_text: '<tool_call>
-
-                <function=capture_payload>
-
-                <parameter=metrics>
-
-                ["temperature","humidity"]
-
-                </parameter>
-
-                <parameter=count>
-
-                5
-
-                </parameter>
-
-                </function>
-
-                </tool_call>'
-        provenance:
-          crate_version: 0.10.16
-          source_sha256: 79889e19f398a0821772eb869cb3682a0168d34f0ac0da4f1b2b101c26a24b3b
-          git_commit: 5db6c8947b1d18630f3a68c713e6573a76df2ee8
-          implementation: dynamo_v2
-          version: 0.10.16
-          adapter_sha256: 2de64c1bfaa0a8aa86a1fc2a01c6b752a489f9383ae4e2c26b12ea9721bf9920
-          job_sha256: 8f795c3210a437e4abe9f35fa4df019bf9e62d0533d02d4c4bf446b448df1889
-        resolution: fresh_execution
 record_defaults:
-  member: conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.16.yaml
+  member: conformance/fixtures-unified-v2/families/qwen3_coder/dynamo_v2-0.10.18.yaml
   producer: producer_7fc319cb3947da5f
   context: context_cdf0b3c0134ec96f
 records:
@@ -1751,7 +1581,7 @@ records:
       - expected: []
   enum_contradicting_declared_type:
     case_key: UNIFIED.7-tool-argument-declared-types-enum_contradicting_declared_type
-    context: context_8789b8a0e08ea5f8
+    context: context_a9d2890ca0130c59
     request: 35182c26d396b2a362752963a084e6f9a3e22ccdb79a7b6f16f21e980acb815a
     output:
       assembled:
@@ -5026,7 +4856,7 @@ records:
       - expected: []
   schema_enum_integer_union_string_nonmember:
     case_key: UNIFIED.7-tool-argument-declared-types-enum_integer_union_string_nonmember
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 37a7a9e8228ba2b6188edeeef60f84e6fe99c7aa6458ef3eedfcdbbc6bb00eeb
     output:
       assembled:
@@ -5057,7 +4887,7 @@ records:
       - expected: []
   schema_enum_string_literal_boolean_union:
     case_key: UNIFIED.7-tool-argument-declared-types-enum_string_literal_boolean_union
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: ac5725ca9ab00bb1f38e2b2a68d29dc1bcf24f1ffc92510f9c329c8526ca13d8
     output:
       assembled:
@@ -5088,7 +4918,7 @@ records:
       - expected: []
   schema_float_const_integer_precision:
     case_key: UNIFIED.7-tool-argument-unions-and-intersections-float_const_integer_precision
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: b108ec20379b27ea697ea8d79179ab80395e1e424b36e52878802cf0a38be12c
     output:
       assembled:
@@ -5209,7 +5039,7 @@ records:
       - expected: []
   schema_overlapping_oneOf_union:
     case_key: UNIFIED.7-tool-argument-unions-and-intersections-overlapping_oneOf_union
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 2726754c9329c16e31c0163c7d3f9a996729c8cdfa95cd8c534db8ea114c4170
     output:
       assembled:
@@ -5240,7 +5070,7 @@ records:
       - expected: []
   schema_ref_nested_id_scope:
     case_key: UNIFIED.7-tool-argument-schema-references-ref_nested_id_scope
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: bd9ccb6050fdc3e675b2fc56dc5ed8d025e0fe08e9206d1e71b6861098ed507b
     output:
       assembled:
@@ -5376,7 +5206,7 @@ records:
       - expected: []
   schema_type_array_string_integer_leading_zero:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_integer_leading_zero
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 2863f2ca68b890cfe33080a0c43207fcacf1dedb5a5e84ef5421ebf3abd1bb93
     output:
       assembled:
@@ -5392,7 +5222,7 @@ records:
       - expected: []
   schema_type_array_string_integer_minimum:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_integer_minimum
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 811a55226c132bcb3a0b6443fcb10e394eb2eaea719c38461d52b035ae911028
     output:
       assembled:
@@ -5408,7 +5238,7 @@ records:
       - expected: []
   schema_type_array_string_integer_not_const:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_integer_not_const
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: c2a707a07d177e51865e01ba87948afc466eb6f06e73c2c833b01de72c296cab
     output:
       assembled:
@@ -5424,7 +5254,7 @@ records:
       - expected: []
   schema_type_array_string_number_decimal:
     case_key: UNIFIED.7-tool-argument-nullability-type_array_string_number_decimal
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: d06306822187a4ca4280c1fa9c62bfbbb859b1be70024156a72f04f41289bdef
     output:
       assembled:
@@ -5440,7 +5270,7 @@ records:
       - expected: []
   schema_typed_enum_union:
     case_key: UNIFIED.7-tool-argument-unions-and-intersections-typed_enum_union
-    producer: producer_22c41dbc6d761a15
+    producer: producer_b039f99d1bb1cc9d
     request: 64803239260c48a0d3dd506281c420524de890454afa2193412a239e3fbd64ee
     output:
       assembled:
