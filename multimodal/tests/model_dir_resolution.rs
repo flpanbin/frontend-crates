@@ -291,7 +291,7 @@ fn nemotron_shortcut() -> Checkpoint {
         files: ["config.json", "processor_config.json", "tokenizer.json"]
             .map(|name| (name, checkpoint[name].clone()))
             .into(),
-        facts: (Rope1D, Family, true, (18, None, None, Some(19))),
+        facts: (Rope1D, Family, true, (18, Some(18), None, Some(19))),
     }
 }
 
@@ -783,7 +783,9 @@ fn nemotron_shortcut_resolves_its_tokenizer_ids_and_refuses_unhonored_knobs() {
         "image_token_id": 18, "image_break_token_id": 20, "image_end_token_id": 19,
         "patch_size": 14, "spatial_merge_size": 2, "longest_edge": 2048,
         "image_mean": [0.48145466, 0.4578275, 0.40821073],
-        "image_std": [0.26862954, 0.26130258, 0.27577711]
+        "image_std": [0.26862954, 0.26130258, 0.27577711],
+        // 1024 patches: 32 x 32 patches of 14 pixels.
+        "video": {"video_token_id": 30, "temporal_patch_size": 2, "frame_size": 448}
     }))
     .unwrap();
     assert_eq!(spec(resolve(|_| {})), expected);
@@ -793,8 +795,9 @@ fn nemotron_shortcut_resolves_its_tokenizer_ids_and_refuses_unhonored_knobs() {
         c.files[1].1["image_processor"]["resample"] = json!(3);
     });
     assert_eq!(spec(overridden), expected);
-    let refused: [fn(&mut Checkpoint); 7] = [
+    let refused: [fn(&mut Checkpoint); 8] = [
         |c| c.files[0].1["image_token_id"] = json!(17),
+        |c| c.files[0].1["video_temporal_patch_size"] = json!(1),
         |c| c.files[0].1["spatial_merge_size"] = json!(1),
         |c| c.files[1].1["processor_class"] = json!("PixtralProcessor"),
         |c| c.files[1].1["image_token"] = json!("<missing>"),
