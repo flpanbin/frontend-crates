@@ -517,12 +517,38 @@ fn render_role_message(
     Ok(())
 }
 
+/// `may_be_fix_tool_schema` backfills a missing/null `function.description`
+/// with `""` for templates that concatenate it unconditionally (e.g. gpt-oss
+/// harmony). Kimi K3 serializes the whole tool object into the tool-declare
+/// block, so that backfill leaks 2 tokens per tool into the prompt. An empty
+/// description carries no information for K3, so drop it here.
+fn strip_empty_descriptions(tools: &Value) -> Value {
+    match tools {
+        Value::Array(items) => Value::Array(
+            items
+                .iter()
+                .map(|tool| {
+                    let mut tool = tool.clone();
+                    if let Some(function) = tool.get_mut("function")
+                        && let Some(obj) = function.as_object_mut()
+                        && matches!(obj.get("description"), Some(Value::String(s)) if s.is_empty())
+                    {
+                        obj.remove("description");
+                    }
+                    tool
+                })
+                .collect(),
+        ),
+        other => other.clone(),
+    }
+}
+
 fn render_tool_declare(
     segments: &mut Vec<RenderedSegment>,
     tools: &Value,
     dynamic: bool,
 ) -> Result<()> {
-    let tools = compact_json(tools)?;
+    let tools = compact_json(&strip_empty_descriptions(tools))?;
     let body = if dynamic {
         format!(
             "## New Tools Available\n\
@@ -2622,4 +2648,15 @@ mod tests {
         let prompt = fmt().render_prompt(&request).unwrap();
         assert_eq!(prompt.pending_segments(), 0);
     }
+    #[test]
+    fn k3_strip_empty_tool_descriptions() {
+        let tools = serde_json::json!([
+            {"type":"function","function":{"name":"foo","description":"","parameters":{"type":"object","properties":{}}}},
+            {"type":"function","function":{"name":"bar","description":"actual","parameters":{"type":"object","properties":{}}}}
+        ]);
+        let stripped = super::strip_empty_descriptions(&tools);
+        assert!(stripped[0]["function"].get("description").is_none());
+        assert_eq!(stripped[1]["function"]["description"], serde_json::json!("actual"));
+    }
+
 }
