@@ -17,8 +17,8 @@ keywords = ["llm", "chat-template", "prompt", "jinja", "inference"]
 # The chat-template engine bridges OpenAI request types (dynamo-protocols) with
 # the HF chat_template jinja engine (minijinja). `dynamo-tokenizers` supplies the
 # public EncodeSegment type and is re-exported for consumers.
-dynamo-protocols = { workspace = true }
-dynamo-tokenizers = { workspace = true }
+dynamo-protocols = { version = "=10.0.2" }
+dynamo-tokenizers = { version = "=4.3.2" }
 
 aho-corasick = { workspace = true }
 anyhow = { workspace = true }
