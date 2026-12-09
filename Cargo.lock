@@ -1155,7 +1155,7 @@ dependencies = [
  "anyhow",
  "dynamo-parsers",
  "dynamo-parsers-v2",
- "dynamo-protocols",
+ "dynamo-protocols 10.0.2",
  "dynamo-renderer",
  "futures",
  "serde",
@@ -1168,7 +1168,7 @@ dependencies = [
 name = "dynamo-decisions"
 version = "0.1.2"
 dependencies = [
- "dynamo-protocols",
+ "dynamo-protocols 10.0.2",
  "serde",
  "serde_json",
  "thiserror 2.0.18",
@@ -1183,9 +1183,9 @@ dependencies = [
  "axum",
  "clap",
  "dynamo-parsers",
- "dynamo-protocols",
+ "dynamo-protocols 10.0.2",
  "dynamo-renderer",
- "dynamo-tokenizers",
+ "dynamo-tokenizers 4.3.2",
  "futures",
  "hf-hub 1.0.0",
  "serde",
@@ -1228,7 +1228,7 @@ dependencies = [
  "aho-corasick",
  "anyhow",
  "async-stream",
- "dynamo-protocols",
+ "dynamo-protocols 10.0.2",
  "dynamo-structural-tag",
  "futures",
  "num-traits",
@@ -1293,6 +1293,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "dynamo-protocols"
+version = "10.0.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b5b09675775fb8bcc5a4dc03ae5cd44724693ec00121309351000eb72d66668a"
+dependencies = [
+ "async-openai",
+ "derive_builder",
+ "futures",
+ "indexmap 2.14.0",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.18",
+ "tracing",
+ "url",
+ "uuid",
+]
+
+[[package]]
 name = "dynamo-renderer"
 version = "10.7.1"
 dependencies = [
@@ -1300,8 +1318,8 @@ dependencies = [
  "anyhow",
  "chrono",
  "dynamo-parsers-v2",
- "dynamo-protocols",
- "dynamo-tokenizers",
+ "dynamo-protocols 10.0.2 (registry+https://github.com/rust-lang/crates.io-index)",
+ "dynamo-tokenizers 4.3.2 (registry+https://github.com/rust-lang/crates.io-index)",
  "either",
  "memchr",
  "minijinja",
@@ -1341,6 +1359,30 @@ dependencies = [
  "serde_json",
  "strum",
  "tempfile",
+ "tiktoken-rs",
+ "tokenizers",
+ "tracing",
+]
+
+[[package]]
+name = "dynamo-tokenizers"
+version = "4.3.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fadd50afb636289cf15024f577011252837a4458a0bca26357deb91d6cbff8f1"
+dependencies = [
+ "aho-corasick",
+ "anyhow",
+ "base64 0.22.1",
+ "basetenkenizer",
+ "blake3",
+ "fancy-regex 0.13.0",
+ "fastokens",
+ "moka",
+ "rayon",
+ "rustc-hash 1.1.0",
+ "serde",
+ "serde_json",
+ "strum",
  "tiktoken-rs",
  "tokenizers",
  "tracing",
