@@ -655,6 +655,22 @@ const SCHEMA_VALUE_KEYWORDS: &[&str] = &[
 // Each array element in these keyword values is a subschema.
 const SCHEMA_ARRAY_KEYWORDS: &[&str] = &["allOf", "anyOf", "oneOf", "prefixItems"];
 
+// Keywords that annotate a schema without constraining the instances it accepts.
+// They are the only `$ref` siblings that can be folded into a resolved target
+// instead of being intersected through `allOf`.
+const ANNOTATION_KEYWORDS: &[&str] = &[
+    "$comment",
+    "$id",
+    "$schema",
+    "default",
+    "deprecated",
+    "description",
+    "examples",
+    "readOnly",
+    "title",
+    "writeOnly",
+];
+
 fn local_ref_with_prefix(reference: &str, prefix: &str) -> Option<String> {
     if reference == "#" {
         Some(prefix.to_string())
@@ -840,6 +856,24 @@ fn resolve_local_refs_inner(
                 if siblings.is_empty() {
                     return Some(resolved);
                 }
+                // A `$ref` sibling is only safe to merge into the resolved target when
+                // every sibling is a pure annotation. Wrapping them in `allOf` produced
+                // schemas that xgrammar silently stopped enforcing: the outer envelope
+                // stayed constrained while the referenced object was generated freely.
+                // Annotation keywords carry no constraint, so folding them into the
+                // resolved schema preserves semantics without emitting `allOf`.
+                if siblings.keys().all(|key| ANNOTATION_KEYWORDS.contains(&key.as_str())) {
+                    let mut merged = match resolved {
+                        Value::Object(object) => object,
+                        other => return Some(other),
+                    };
+                    for (key, value) in siblings {
+                        merged.entry(key).or_insert(value);
+                    }
+                    return Some(Value::Object(merged));
+                }
+                // A sibling that does constrain the target still needs intersection
+                // semantics; keep `allOf` for that case.
                 return Some(serde_json::json!({
                     "allOf": [resolved, Value::Object(siblings)]
                 }));
@@ -1613,5 +1647,51 @@ mod tests {
 
         assert_eq!(format["type"], "const_string");
         assert_eq!(format["value"], "code-42");
+    }
+    #[test]
+    fn annotation_siblings_fold_into_the_resolved_reference() {
+        // Regression: `$ref` siblings used to be wrapped in `allOf`, which xgrammar
+        // stopped enforcing. Annotation-only siblings must fold into the target.
+        let root = json!({
+            "type": "object",
+            "properties": {"value": {"$ref": "#/$defs/db", "title": "Pyrseas yaml"}},
+            "$defs": {"db": {"type": "object", "additionalProperties": false}}
+        });
+        let resolved = resolve_local_refs(&root, &root, &HashSet::new()).unwrap();
+        let value = &resolved["properties"]["value"];
+
+        assert!(value.get("allOf").is_none(), "must not emit allOf: {value}");
+        assert_eq!(value["type"], "object");
+        assert_eq!(value["additionalProperties"], json!(false));
+        assert_eq!(value["title"], "Pyrseas yaml");
+    }
+
+    #[test]
+    fn constraining_siblings_still_intersect_through_all_of() {
+        // A sibling that really constrains the target keeps intersection semantics.
+        let root = json!({
+            "type": "object",
+            "properties": {"value": {"$ref": "#/$defs/db", "minLength": 3}},
+            "$defs": {"db": {"type": "string", "minLength": 1}}
+        });
+        let resolved = resolve_local_refs(&root, &root, &HashSet::new()).unwrap();
+        let value = &resolved["properties"]["value"];
+
+        assert!(value.get("allOf").is_some(), "must keep allOf: {value}");
+        assert_eq!(value["allOf"][0]["minLength"], json!(1));
+        assert_eq!(value["allOf"][1]["minLength"], json!(3));
+    }
+
+    #[test]
+    fn annotation_siblings_do_not_override_the_resolved_target() {
+        // A sibling annotation must never replace a keyword the target already set.
+        let root = json!({
+            "type": "object",
+            "properties": {"value": {"$ref": "#/$defs/db", "title": "outer"}},
+            "$defs": {"db": {"type": "object", "title": "inner"}}
+        });
+        let resolved = resolve_local_refs(&root, &root, &HashSet::new()).unwrap();
+
+        assert_eq!(resolved["properties"]["value"]["title"], "inner");
     }
 }
